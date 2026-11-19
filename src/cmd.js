@@ -100,9 +100,9 @@ export const commands = {
 
   // Pay the given invoice, emit an event that can be observed externally (by stream.js),
   // and return it with the invoice metadata.
-, async _pay(paystr, ...args) {
+, async _xpay(paystr, ...args) {
     this.emit('paying', paystr)
-    const pay_result = await this.pay(paystr, ...args)
+    const pay_result = await this.call('xpay', [paystr, ...args])
     await attachInvoiceMeta(this, pay_result)
     return pay_result
   }
