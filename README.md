@@ -1,12 +1,10 @@
 # Spark Lightning Wallet Euro
 
-<b>This fork of Spark-wallet shows prices in Euro plus Bolt12 offers working.
+<b>This fork of Spark-wallet shows prices in Euro, with Bolt12 offers fully functional.
 
-WARNING: This fork of Spark-wallet returns your offer for any amount when paying a bolt12 offer. 
+It gives the user the option to automatically return an offer for any amount (instead of a note) when paying a Bolt12 offer. 
 
-Compatible with Core Lightning version v23.05 or higher. 
-
-The `allow-deprecated-apis=false` is optional in config.
+Compatible with Core Lightning version 26.10 or higher. 
 
 Note: the usd version can be found [here](https://github.com/hMsats/spark-wallet-usd.git)
 
