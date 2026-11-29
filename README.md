@@ -1,6 +1,6 @@
 # Spark Lightning Wallet Euro
 
-<b>This fork of Spark-wallet shows prices in Euro, with Bolt12 offers fully functional.
+This fork of Spark-wallet shows prices in Euro, with Bolt12 offers fully functional.
 
 It gives the user the option to automatically return an offer for any amount (instead of a note) when paying a Bolt12 offer. 
 
@@ -38,7 +38,6 @@ I open spark-wallet in the address bar of a browser on my smart phone like this:
 bitcoinserver.nl:9737
 
 and then create a link/app on the home screen of my phone
-</b>
 
 THE REST OF THE TEXT IS FROM THE ORIGINAL SPARK-WALLET:
 
